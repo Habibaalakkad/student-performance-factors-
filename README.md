@@ -53,10 +53,4 @@ Scikit-learn (ML models, pipelines, metrics, GridSearchCV)
 
 Matplotlib, Seaborn (data visualization)
 
-🔮 Next Steps
 
-Try XGBoost / LightGBM for faster training and better accuracy.
-
-Implement SHAP values for advanced feature interpretability.
-
-Deploy as a web app with Streamlit to allow interactive predictions.
